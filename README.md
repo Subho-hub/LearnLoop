@@ -1,6 +1,6 @@
-# Study Buddy
+# LearnLoop — study, quiz, review, repeat
 
-Study Buddy is a beginner-friendly study tool that organizes learning by chapter. Each chapter has its own workspace for reference questions, notes, and study progress.
+LearnLoop is a beginner-friendly study tool that organizes learning by chapter. Each chapter has its own workspace for reference questions, notes, and study progress.
 
 ## What it does
 
